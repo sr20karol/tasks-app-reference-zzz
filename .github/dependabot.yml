@@ -23,7 +23,7 @@ updates:
     open-pull-requests-limit: 3
     ignore:
       - dependency-name: "python"
-        update-types: ["version-update:server-major", "version-update:server-minor"]
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
     groups:
       base-images:
         patterns: ["python"]
